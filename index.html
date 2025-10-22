@@ -1,0 +1,70 @@
+ <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>Mistério dos Cristais Antigos</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <img src="img/cenario-passo0.png" alt="">
+            <p>Enquanto explorava a biblioteca da cidade, encontrei um diário antigo que falava sobre cristais mágicos escondidos no Brasil. Segundo o diário, eles estão ligados a uma força antiga capaz de mudar o destino do mundo. O diário menciona dois possíveis locais: um no sul e outro no nordeste. Decidi investigar</p>
+            <button class="btn-proximo" data-proximo="1">Paraná</button>
+            <button class="btn-proximo" data-proximo="2">Alagos</button>
+        </div>
+        <div class="passo" id="passo-1">
+            <p>Você começa sua jornada no Paraná, descendo por uma trilha estreita dentro do Parque Estadual de Vila Velha. As formações rochosas parecem esconder mais do que aparentam.</p>
+            <button class="btn-proximo" data-proximo="3">Explorar entre as pedras gigantes</button>
+            <button class="btn-proximo" data-proximo="4">Desistir e voltar</button>
+        </div>
+        <div class="passo" id="passo-2">
+            <p>Sua jornada começa em Alagoas, nas falésias coloridas da Praia do Gunga. Um velho pescador fala de uma lenda sobre um cristal escondido nas profundezas de um lago sagrado. Por qual você começa?</p>
+            <button class="btn-proximo" data-proximo="5">Seguir até o Lago Azul</button>
+            <button class="btn-proximo" data-proximo="6">Ignorar a história e voltar</button>
+        </div>
+        <div class="passo" id="passo-3">
+            <p>Entre as rochas, você encontra símbolos entalhados com inscrições antigas, indicando que o próximo cristal está nas cavernas de Eldorado, no interior do estado de São Paulo.</p>
+            <button class="btn-proximo" data-proximo="7">Seguir para Eldorado</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <img src="img/cenario-passo4-voltar-casa.png" alt="imagem voltando para casa e desitindo da aventura">
+            <p>Dentro da caverna, a escuridão é total. Você ouve sons misteriosos e vê dois túneis à frente.</p>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>O túnel leva a um beco sem saída. Você encontra apenas morcegos e pedras comuns.</p>
+            <button class="btn-proximo" data-proximo="7">Retornar e tentar o outro túnel</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>O túnel à esquerda revela uma sala secreta iluminada por um cristal flutuante. Você encontrou um dos Cristais Antigos!</p>
+            <button class="btn-proximo" data-proximo="8">Tocar no cristal e concluir a missão</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>No lago, um mergulho revela uma entrada submersa para uma gruta escondida. Lá dentro, há dois caminhos iluminados por luzes naturais.</p>
+            <button class="btn-proximo" data-proximo="9">Caminho com luz azul</button>
+            <button class="btn-proximo" data-proximo="10">Caminho com luz vermelha</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>O caminho leva a uma área bloqueada por pedras. Nada além de silêncio e um eco distante.</p>
+            <button class="btn-proximo" data-proximo="7">Retornar e tentar o outro caminho</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <p>Você encontra uma câmara submersa com o cristal flutuando sobre uma rocha. Você o toca, e ele brilha intensamente.</p>
+            <button class="btn-proximo" data-proximo="11">Pegar o cristal e concluir a missão</button>
+        </div>
+
+        
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
